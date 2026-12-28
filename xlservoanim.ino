@@ -1,5 +1,5 @@
 /*
- Altair Technologies, dec 2027
+ Altair Technologies, dec 2026
 beth@altair4.co.uk
 Operators:And &&, or ||, not !, inc ++, Dec --, ==, !=, <=, <,  
  Git Commands:
@@ -22,12 +22,9 @@ FIND SERVO DIRECTIONS!  then change all functions to servU for wing0 and ear0 jo
 */
 
 
-//#include <Servo.h>
 #include <ESP32Servo.h>
 #include <esp_now.h>
 #include <WiFi.h>
-//#include <Adafruit_MPU6050.h>
-//#include <Adafruit_Sensor.h>
 #include <Adafruit_NeoPixel.h>
 Adafruit_NeoPixel stripbody(12, 20, NEO_GRB + NEO_KHZ800);  //set led pin
 #include <AlashMPU.h>
